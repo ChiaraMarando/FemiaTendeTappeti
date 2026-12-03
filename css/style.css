@@ -856,7 +856,7 @@ main {
  }
 
  .card-servizio {
-  flex: 0 0 33.33%;
+  flex: 0 0 50%;
   height: 350px;
   display: flex;
   flex-direction: column;
